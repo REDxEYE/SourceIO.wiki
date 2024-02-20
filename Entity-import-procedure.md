@@ -23,5 +23,3 @@ The "Entity loading" block offers several options:
 - **Use Instances**: Opt for Blender collection instances to optimize scene performance and reduce lag/memory consumption. Disabling this will result in real geometry being placed for each entity, with an additional option appearing:
 
   - **Replace entity**: When enabled, the newly loaded model will replace the placeholder entity. If disabled, the new model will be parented to the entity object, maintaining the placeholder in the scene structure.
-
-By clearly structuring the information and providing direct explanations for each step and option, users should find it easier to understand how to work with BSP imports and manage entity placeholders within their projects.
