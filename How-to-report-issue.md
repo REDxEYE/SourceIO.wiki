@@ -1,6 +1,21 @@
-Let's say after you imported a map or model or whatever and something does not look right, like missing textures, or missing parts of a map, what would be your steps?
-* Open the blender system console. To open it go to the `Window` menu, then click `Toggle system console`
-* Copy everything from the console(you can replace your name and other information you don't want to show).
-* Send a message to the SourceIO discord server or create an issue on GitHub.
-* In the message mention the game, model/map name, where you got these files from, and optionally upload the map/model if it's not available(you can do it in discord and DM user called `RED_EYE` on SourceIO server)
-* Add the console text you copied to the end of the message. Please avoid attaching screenshots of the console since most of the time screenshots does not catch all the information I need to understand your issue.
+If you've imported a map, model, or any other asset and notice issues such as missing textures or parts of the map, here are the steps to address the problem:
+
+1. **Open the Blender System Console**: 
+   - Navigate to the `Window` menu.
+   - Select `Toggle System Console` to open it.
+
+2. **Copy Console Output**: 
+   - Copy all the text from the console. Feel free to omit or replace your name and any other personal information you prefer to keep private.
+
+3. **Report the Issue**: 
+   - You can report the issue by sending a message on the SourceIO Discord server or creating an issue on GitHub.
+
+4. **Include Detailed Information**: 
+   - In your message or issue report, specify the game, the name of the model/map, and the source of these files. 
+   - If the map/model isn't publicly available, consider uploading it directly in the Discord message or DM the user `RED_EYE` on the SourceIO server.
+
+5. **Attach Console Output**: 
+   - Append the copied console text to your message. 
+   - Please refrain from attaching screenshots of the console. Textual information is preferred as screenshots often fail to capture all necessary details for diagnosing your issue.
+
+By following these steps, you provide comprehensive information that can significantly aid in understanding and resolving your issue efficiently.
