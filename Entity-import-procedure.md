@@ -1,5 +1,3 @@
-## Importing BSP Files
-
 After importing BSP files into your project, you may notice that instead of actual models (props), there are floating crosses visible, as shown in the image below:
 
 ![BSP Import Placeholder Image](https://github.com/REDxEYE/SourceIO/assets/17544576/b0f87aea-d9c8-4345-b767-b17fc6979dff)
