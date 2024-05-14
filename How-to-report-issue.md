@@ -12,7 +12,7 @@ If you've imported a map, model, or any other asset and notice issues such as mi
 
 4. **Include Detailed Information**: 
    - In your message or issue report, specify the game, the name of the model/map, and the source of these files. 
-   - If the map/model isn't publicly available, consider uploading it directly in the Discord message or DM the user `RED_EYE` on the SourceIO server.
+   - If the map/model isn't publicly available, consider uploading it to the SourceIO  Discord server or DM the user `RED_EYE` on the SourceIO server.
 
 5. **Attach Console Output**: 
    - Append the copied console text to your message. 
