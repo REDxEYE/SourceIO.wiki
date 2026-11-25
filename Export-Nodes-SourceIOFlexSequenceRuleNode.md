@@ -4,6 +4,9 @@
 
 ![Flex sequence rule node](https://raw.githubusercontent.com/wiki/REDxEYE/SourceIO/images/export-nodes/SourceIOFlexSequenceRuleNode.png)
 
+> [!WARNING]
+> The first flex in the sequence is active by default, at controller value `0`. The sequence does not start from Basis.
+
 Drives an ordered list of shape keys on one mesh from a single 0–1 controller. Each pose gets an evenly spaced stop. Between stops, the two adjacent poses crossfade with eased interpolation.
 
 ## Inputs
@@ -35,7 +38,6 @@ Drives an ordered list of shape keys on one mesh from a single 0–1 controller.
 
 ## Caveats
 
-* The first pose is active at controller value `0`; this isn't a fade from Basis.
 * Don't drive the same keys again with separate rules. A generated `<shape>.neg` name must not collide with an existing key.
 
 Back to [Export Nodes](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes)
