@@ -6,6 +6,7 @@
 
 > [!WARNING]
 > The first flex in the sequence is active by default, at controller value `0`. The sequence does not start from Basis.
+> To start with no deformation, create a separate shape key with a unique name and no differences from Basis, then put it first in the list. Do not select Basis itself.
 
 Drives an ordered list of shape keys on one mesh from a single 0–1 controller. Each pose gets an evenly spaced stop. Between stops, the two adjacent poses crossfade with eased interpolation.
 
