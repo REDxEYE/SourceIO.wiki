@@ -101,6 +101,7 @@ The same buttons exist in the node editor sidebar (*Group* tab, *Source 1 Export
 | Export meshes only | Writes only the DMX/SMD files (with flexes and vertex animation sequences). |
 | Export materials and textures only | Writes only linked VMT/VTF files. |
 | Export and compile Source 1 model | Exports, then compiles with the chosen backend. The compiler log is stored in the hidden Text `.<model name>.compile.log`; an error is raised if the compiler leaves the `.mdl` unchanged. |
+| Package | Opens a folder picker. Copies the existing compiled model and sidecars from **Game root**, plus the model's VMTs and referenced VTFs, preserving the `models/` and `materials/` layout. Does not export or recompile. Missing material dependencies are reported as warnings. |
 
 ## Example workflow
 

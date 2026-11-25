@@ -46,7 +46,7 @@ Controller `width` (−1..1) → Flex crossfade (input −1..1) → **From** →
 ## Caveats
 
 * Input minimum ≥ maximum fails the export.
-* Only one blend is produced per node; for more than two targets chain nodes or use [Flex remap](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOFlexRemapNode) and [Flex arithmetic](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOFlexMathNode).
+* Only one blend is produced per node. For an ordered list of shape keys driven by one 0–1 controller, use [Flex sequence rule](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOFlexSequenceRuleNode).
 * The input is required, even if only one output is used.
 
 Back to [Export Nodes](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes)

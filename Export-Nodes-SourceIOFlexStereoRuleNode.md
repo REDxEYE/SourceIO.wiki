@@ -11,6 +11,7 @@ Drives a pair of shape keys – one for the left side, one for the right – fro
 | Socket | Type | Multi-input | Description |
 | --- | --- | --- | --- |
 | **Value** | Flex expression | No (exactly one link, required) | A controller's **Value** or an expression node output. The expression is exported twice: with controller names prefixed `left_` for the left key and `right_` for the right key. |
+| **Extra range** | Flex expression | No (optional) | With **Use shape key range** enabled, clamps to 0–1 and scales the extra deformation on both keys. See [Shape flex rule](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOFlexShapeRuleNode#properties) for the mapping. Unlinked uses the full ranges. |
 
 ## Outputs
 
